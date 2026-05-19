@@ -163,7 +163,7 @@ A planilha `clientes.xlsx` possui duas abas:
 
 ## 💡 Evoluções possíveis
 
-- [ ] Interface web com Streamlit para operação sem código
+- [x] Interface web com Streamlit para operação sem código ✅
 - [ ] Dashboard Power BI conectado à planilha (aging de carteira, taxa de recuperação)
 - [ ] Agendamento automático com `schedule` ou Windows Task Scheduler
 - [ ] Integração com Google Sheets via API
@@ -179,5 +179,5 @@ Esta ferramenta deve ser utilizada em conformidade com os Termos de Uso do Whats
 ---
 
 ## 👨‍💻 Autor
-
+Renan Lima
 Desenvolvido como projeto de portfólio em Análise de Dados e Automação com Python.
