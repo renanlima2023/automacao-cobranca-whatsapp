@@ -1,0 +1,14 @@
+# Ambiente virtual
+.venv/
+
+# Dados reais (nunca subir planilhas com dados de clientes reais)
+data/
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
