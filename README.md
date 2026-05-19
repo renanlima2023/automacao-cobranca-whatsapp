@@ -179,5 +179,9 @@ Esta ferramenta deve ser utilizada em conformidade com os Termos de Uso do Whats
 ---
 
 ## 👨‍💻 Autor
-Renan Lima
+
+**Renan Lima**
 Desenvolvido como projeto de portfólio em Análise de Dados e Automação com Python.
+
+[![GitHub](https://img.shields.io/badge/GitHub-renanlima2023-181717?style=flat&logo=github)](https://github.com/renanlima2023)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Renan%20Lima-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/renan-slima)
